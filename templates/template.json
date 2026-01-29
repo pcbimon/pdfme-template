@@ -1,0 +1,21 @@
+{
+  "basePdf": { "width": 210, "height": 297, "padding": [10, 10, 10, 10] },
+  "schemas": [
+    [
+      {
+        "name": "fullName",
+        "type": "text",
+        "position": { "x": 20, "y": 20 },
+        "width": 120,
+        "height": 12
+      },
+      {
+        "name": "qr",
+        "type": "qrcode",
+        "position": { "x": 160, "y": 20 },
+        "width": 40,
+        "height": 40
+      }
+    ]
+  ]
+}
